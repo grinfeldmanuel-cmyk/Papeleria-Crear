@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Papelera Crear — materiales para imaginar, diseñar y hacer." />
+    <title>Papelera Crear — Tienda</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Playfair+Display:ital,wght@500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="additions.css" />
+  </head>
+  <body>
+    <div class="topbar">Envío gratis a todo el país en compras mayores a $55.000 <a href="#beneficios">Conocé más</a></div>
+    <header class="header" id="inicio">
+      <a class="brand" href="#inicio" aria-label="Papelera Crear, inicio">PAPELERA CREAR<span>®</span></a>
+      <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false"><i></i><i></i></button>
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="#tienda">Tienda</a><a href="#categorias">Categorías</a><a href="#historia">Quiénes somos</a><a href="#contacto">Contacto</a>
+      </nav>
+      <button class="cart-button" id="open-cart" aria-label="Abrir carrito">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h2l2.2 11.2a2 2 0 0 0 2 1.6h7.9a2 2 0 0 0 2-1.6L20 7H6M9 21a1 1 0 1 0 0-2 1 1 0 0 0 0 2Zm8 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z"/></svg>
+        <span>Carrito</span><b id="cart-count">0</b>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy"><p class="eyebrow">Materiales para crear · 2026</p><h1>Todo empieza<br />con una <em>idea.</em></h1><p class="hero-text">Papeles, herramientas y materiales para dar forma a tus proyectos, desde el primer boceto.</p><a class="button button-dark" href="#tienda">Explorar materiales <span>→</span></a></div>
+        <div class="hero-image"><img src="https://ravensatodds.com/app/uploads/2026/02/84A6451-web.jpg" alt="Persona armando una maqueta arquitectónica de cartón" /><p class="image-caption">Manos a la obra.</p></div>
+      </section>
+
+      <section class="time-saver"><div><p class="eyebrow">Cuando el tiempo importa</p><h2>Menos vueltas.<br /><em>Más tiempo para crear.</em></h2></div><div class="time-saver-copy"><p>¿Tenés una entrega de arquitectura cerca? Pedí tus materiales por acá y evitá perder tiempo recorriendo el centro. Elegí lo que necesitás, recibilo donde estés y dedicá esas horas a terminar tu maqueta.</p><a class="button button-dark" href="#tienda">Comprar sin salir <span>→</span></a></div></section>
+
+      <section class="products-section section" id="tienda">
+        <div class="section-heading"><div><p class="eyebrow">Nuestra selección</p><h2>Favoritos del taller</h2></div><a class="text-link desktop-only" href="#catalogo">Ver todo <span>→</span></a></div>
+        <div class="filters" id="categorias"><button class="filter active" data-filter="all">Todo</button><button class="filter" data-filter="papeles">Papeles</button><button class="filter" data-filter="escritura">Escritura</button><button class="filter" data-filter="maquetas">Maquetas</button></div>
+        <!-- PRODUCTOS: editá el listado y precios en app.js -->
+        <div class="product-grid" id="product-grid"></div>
+      </section>
+
+      <section class="benefits section" id="beneficios"><article><div>✦</div><h3>Materiales elegidos</h3><p>Todo lo necesario para que tus ideas lleguen más lejos.</p></article><article><div>◌</div><h3>Ahorrá tiempo</h3><p>Comprá online y evitá el viaje al centro cuando tenés una entrega cerca.</p></article><article><div>♡</div><h3>Envíos a todo el país</h3><p>Recibí tu pedido donde estés. Gratis desde $55.000.</p></article><article><div>↺</div><h3>Asesoramiento real</h3><p>Te ayudamos a encontrar el material ideal para tu proyecto.</p></article></section>
+
+      <section class="newsletter"><div><p class="eyebrow">Ideas en tu correo</p><h2>Inspiración para<br />tu próximo proyecto.</h2></div><form id="newsletter-form"><label for="email">Tu email</label><div><input id="email" type="email" placeholder="hola@ejemplo.com" required /><button type="submit" aria-label="Suscribirme">→</button></div><small id="newsletter-message">Recibí novedades, lanzamientos y 10% OFF en tu primera compra.</small></form></section>
+    </main>
+
+    <footer class="footer" id="contacto"><div class="footer-brand"><a class="brand" href="#inicio">PAPELERA CREAR<span>®</span></a><p>Materiales para imaginar,<br />diseñar y hacer.</p></div><div><h4>Explorar</h4><a href="#tienda">Tienda</a><a href="#categorias">Categorías</a><a href="#historia">Quiénes somos</a></div><div><h4>Ayuda</h4><a href="#beneficios">Envíos y entregas</a><a href="#beneficios">Cambios y devoluciones</a><a href="mailto:hola@papeleracrear.com">Preguntas frecuentes</a></div><div><h4>Seguinos</h4><a href="#">Instagram</a><a href="#">Pinterest</a><a href="#">TikTok</a></div><div class="footer-bottom"><span>© 2026 Papelera Crear. Todos los derechos reservados.</span><span><!-- CONTACTO: reemplazá por tus datos -->hola@papeleracrear.com · +54 11 5555 5555</span></div></footer>
+
+    <aside class="cart-panel" id="cart-panel" aria-label="Carrito de compras" aria-hidden="true"><div class="cart-head"><h2>Tu carrito <span id="cart-panel-count">(0)</span></h2><button class="close-cart" aria-label="Cerrar carrito">×</button></div><div id="cart-items" class="cart-items"><p class="empty-cart">Tu carrito está vacío.<br />Encontrá algo que te guste.</p></div><div class="cart-foot"><div class="subtotal"><span>Subtotal</span><strong id="cart-total">$0</strong></div><small>El envío se calcula al finalizar la compra.</small><button class="button button-dark checkout">Finalizar compra <span>→</span></button></div></aside><div class="overlay" id="overlay"></div>
+    <script src="app.js"></script>
+  </body>
+</html>

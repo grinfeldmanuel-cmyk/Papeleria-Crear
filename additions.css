@@ -1,0 +1,19 @@
+.time-saver {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8%;
+  align-items: center;
+  background: #e5d8c4;
+  padding: 85px 12%;
+}
+
+.time-saver h2 { font-size: clamp(32px, 4vw, 52px); margin: 0; }
+.time-saver-copy p { line-height: 1.7; color: #4f4c46; margin: 0 0 28px; max-width: 450px; }
+
+@media (max-width: 760px) {
+  .time-saver { grid-template-columns: 1fr; padding: 65px 9%; gap: 28px; }
+}
+
+.payment-page { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 12%; background: #f4f2ed; }
+.payment-page h1 { font-size: clamp(42px, 6vw, 74px); max-width: 700px; margin: 0 0 24px; }
+.payment-page > p:not(.eyebrow) { max-width: 510px; line-height: 1.7; margin-bottom: 30px; color: #55574f; }
